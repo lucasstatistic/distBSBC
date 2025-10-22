@@ -1,0 +1,31 @@
+Package: BSBC
+Title: Bivariate Simplex and Beta Copula Models
+Version: 1.0.0
+Authors@R:Emerson Amaral
+          Lucas S. Vieira
+          Vanessa Barros
+          Lizandra C. Fabio
+          Jalmar M. F. Carrasco
+Maintainer:Emerson Amaral
+          Lucas S. Vieira
+          Jalmar M. F. Carrasco <carrascojalmar@gmail.com>
+Description: Implements bivariate simplex and beta distribution models with various copula structures.
+    Provides functions for simulation, parameter estimation, model comparison, and visualization
+    of bivariate proportional data.
+License: GPL-3
+Depends: R (>= 3.5.0)
+Imports: 
+    copula,
+    gamlss.dist,
+    numDeriv,
+    stats,
+    graphics,
+    grDevices
+Suggests: 
+    testthat,
+    knitr,
+    rmarkdown,
+    RandomFieldsUtils
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.2.3
